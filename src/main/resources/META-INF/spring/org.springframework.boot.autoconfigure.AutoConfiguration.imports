@@ -1,0 +1,2 @@
+com.demo.lock.config.RedissonClientConfig
+com.demo.lock.config.RedissonLockAutoConfiguration
